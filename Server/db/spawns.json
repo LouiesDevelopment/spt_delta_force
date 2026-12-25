@@ -1,0 +1,8 @@
+{
+ "spawns": {
+  "bigmap": 25,
+  "interchange": 25,
+  "rezervbase": 25,
+  "tarkovstreets": 25
+ }
+}

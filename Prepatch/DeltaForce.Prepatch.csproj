@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(SPTPath)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="Mono.Cecil" HintPath="$(SPTPath)\BepInEx\core\Mono.Cecil.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(SPTPath)\EscapeFromTarkov_Data\Managed\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(SPTPath)\EscapeFromTarkov_Data\Managed\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="MoreBotsPrepatch" HintPath="$(PrepatchDll)" Private="false" />
+  </ItemGroup>
+</Project>
